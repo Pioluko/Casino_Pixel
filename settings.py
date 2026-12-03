@@ -1,0 +1,9 @@
+WIDTH = 960
+HEIGHT = 540
+FPS = 60
+TITLE = 'Casino Pixel'
+
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+BG_COLOR = (20, 12, 40)
+
